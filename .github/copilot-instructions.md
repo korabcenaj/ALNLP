@@ -1,0 +1,6 @@
+- [ ] Scaffold the Albanian NLP data collection project (Python, src/ structure, requirements.txt, README.md, data/ folder)
+- [ ] Generate scripts for: Common Crawl/OSCAR filtering, Wikipedia cleaning, news scraping, deduplication/normalization, Label Studio integration
+- [ ] Write setup and usage instructions in README.md
+- [ ] Ensure all scripts are in src/ and ready for use
+- [ ] No VS Code extensions required
+- [ ] Project is ready when all scripts exist and README.md is up to date

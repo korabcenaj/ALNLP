@@ -1,0 +1,23 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: alnpl-data-processing
+spec:
+  template:
+    spec:
+      containers:
+      - name: data-processor
+        image: alnlp-pipeline:latest
+        command: ["python3", "src/filter_oscar_commoncrawl.py"]
+        volumeMounts:
+        - name: data-volume
+          mountPath: /mnt/data
+        resources:
+          limits:
+            nvidia.com/gpu: 1
+      restartPolicy: Never
+      volumes:
+      - name: data-volume
+        persistentVolumeClaim:
+          claimName: alnlp-data-pvc
+  backoffLimit: 2

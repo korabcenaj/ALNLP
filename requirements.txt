@@ -1,0 +1,7 @@
+requests
+beautifulsoup4
+lxml
+mwparserfromhell
+dvc
+label-studio-sdk
+pandas
